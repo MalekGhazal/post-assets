@@ -60,30 +60,37 @@ def bar(c,n,tot,tile,fg,pbg,pfg,label="Swipe",y0=1176):
     lw=F("JB",40).getlength(label)/S; ax=96+lw+48
     c.line([(ax-26,y0+64),(ax+24,y0+64)],fg,7); c.line([(ax+6,y0+46),(ax+24,y0+64),(ax+6,y0+82)],fg,7)
     c.pill(996,y0+64,f"{n} / {tot}",pbg,pfg,30)
+THEMES={"A":dict(cv=VI,cf=WH,ct=TD,pb=VI,s=BONE,acc=VI,accf=WH,sub="#E6DFFF"),
+"B":dict(cv=TD,cf=WH,ct=VI,pb=TD,s=BONE,acc=VI,accf=WH,sub="#BFE9DF"),
+"C":dict(cv=MINT,cf=TD,ct=TD,pb=VI,s="#F4F1FF",acc=VI,accf=WH,sub="#0B3A35"),
+"D":dict(cv=LAV,cf=TD,ct=VI,pb=TD,s=MINT,acc=TD,accf=MINT,sub="#2A1F66"),
+"E":dict(cv=VI,cf=WH,ct=TD,pb=MINT,s=LAV,acc=TD,accf=LAV,sub="#E6DFFF")}
 def render(p,tag):
-    os.makedirs(OUT,exist_ok=True); cv=p["cover"]
-    c=C(VI); c.tx(64,72,"SADA",F("J",54),WH); c.pill(1016,98,"CLIPPING · UGC",TD,WH)
+    os.makedirs(OUT,exist_ok=True); cv=p["cover"]; T=THEMES[p.get("theme","A")]
+    c=C(T["cv"]); c.tx(64,72,"SADA",F("J",54),T["cf"]); c.pill(1016,98,"CLIPPING · UGC",TD if T["cv"]!=TD else VI,WH)
     y=190
-    for ln in cv["head"]: c.tx(64,y,ln,F("J",120,True),WH); y+=142
-    c.rr(48,540,1032,930,44,TD); phones(c,540,735,VI,[MINT,LAV,WH,MINT],WH)
-    c.rr(48,950,1032,1160,44,TD); c.ar(996,1010,cv["ar"],58,WH); c.ar(996,1084,cv["arsub"],36,MINT); c.tx(96,1125,"sadaclips.com",F("JB",28),LAV,"lm")
-    bar(c,1,7,BONE,TD,VI,WH); c.save(f"{OUT}/{tag}_01.jpg")
+    for ln in cv["head"]: c.tx(64,y,ln,F("J",120,True),T["cf"]); y+=142
+    c.rr(48,540,1032,930,44,T["ct"]); phones(c,540,735,T["pb"],[MINT,LAV,WH,MINT],WH if T["pb"]!=WH else TD)
+    c.rr(48,950,1032,1160,44,T["ct"]); c.ar(996,1010,cv["ar"],58,WH); c.ar(996,1084,cv["arsub"],36,MINT if T["ct"]!=MINT else TD); c.tx(96,1125,"sadaclips.com",F("JB",28),LAV,"lm")
+    bar(c,1,7,T["s"],TD,T["acc"],T["accf"]); c.save(f"{OUT}/{tag}_01.jpg")
     for i,s in enumerate(p["slides"],2):
-        c=C(BONE); c.pillL(64,98,s["k"],TD,WH); c.tx(1016,98,"SADA",F("J",50),VI,"rm")
+        c=C(T["s"]); c.pillL(64,98,s["k"],TD,WH); c.tx(1016,98,"SADA",F("J",50),T["acc"] if T["acc"]!=TD else TD,"rm")
         y=190
         for ln in s["h"]:
             if isinstance(ln,str): c.tx(64,y,ln,F("J",100,True),TD)
-            else: c.hl(64,y,ln[0],ln[1],ln[2],100,TD,VI,WH)
+            else: c.hl(64,y,ln[0],ln[1],ln[2],100,TD,T["acc"],T["accf"])
             y+=114
         c.wrap(64,y+24,s["b"],"JM",34,"#33423f",900,48)
-        c.rr(48,730,1032,866,36,VI)
-        for k,t in enumerate(s["ar"]): c.ar(996,768+k*58,t,42,WH)
-        c.rr(48,880,1032,1160,44,TD); G[s["g"]](c,1020); bar(c,i,7,TD,WH,VI,WH); c.save(f"{OUT}/{tag}_{i:02d}.jpg")
-    t=p["cta"]; c=C(VI); c.tx(64,72,"SADA",F("J",54),WH); c.pill(1016,98,"YOUR MOVE",TD,WH)
-    c.tx(64,230,"READY TO",F("J",150,True),WH); c.tx(64,380,"BE",F("J",150,True),WH); c.hl(64,575,"","EVERYWHERE?","",112,WH,TD,MINT)
-    c.wrap(64,740,"Book a free call and we will map your first campaign. Content in Arabic and English.","JM",38,"#E6DFFF",900,56)
+        c.rr(48,730,1032,866,36,T["acc"])
+        for k,t in enumerate(s["ar"]): c.ar(996,768+k*58,t,42,T["accf"])
+        c.rr(48,880,1032,1160,44,TD); G[s["g"]](c,1020); bar(c,i,7,TD,WH,*((MINT,TD) if T["acc"]==TD else (T["acc"],T["accf"]))); c.save(f"{OUT}/{tag}_{i:02d}.jpg")
+    c=C(T["cv"]); cf=T["cf"]; c.tx(64,72,"SADA",F("J",54),cf); c.pill(1016,98,"YOUR MOVE",TD if T["cv"]!=TD else VI,WH)
+    c.tx(64,230,"READY TO",F("J",150,True),cf); c.tx(64,380,"BE",F("J",150,True),cf)
+    if cf==WH: c.hl(64,575,"","EVERYWHERE?","",112,WH,TD,MINT)
+    else: c.hl(64,575,"","EVERYWHERE?","",112,TD,TD,T["cv"])
+    c.wrap(64,740,"Book a free call and we will map your first campaign. Content in Arabic and English.","JM",38,T["sub"],900,56)
     c.rr(48,930,1032,1160,44,TD); c.ar(996,985,"جاهز لتنتشر في كل مكان؟",54,WH); c.ar(996,1052,"احجز مكالمتك المجانية مع SADA",36,MINT); c.tx(96,1128,"sadaclips.com",F("J",36,True),LAV,"lm")
-    bar(c,7,7,BONE,TD,VI,WH,"Book a call"); c.save(f"{OUT}/{tag}_07.jpg")
+    bar(c,7,7,T["s"],TD,T["acc"],T["accf"],"Book a call"); c.save(f"{OUT}/{tag}_07.jpg")
 if __name__=="__main__":
     posts=json.load(open(sys.argv[1]))
     for tag in sys.argv[2:]: render(posts[tag],tag)

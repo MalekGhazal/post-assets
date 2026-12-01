@@ -21,16 +21,22 @@ class C:
             if f.getlength(q)/S > maxw: s.tx(x, y, line, f, fill); y += step; line = w
             else: line = q
         if line: s.tx(x, y, line, f, fill)
-    def bottom(s, n, tot, label, tile=INK, fg=WHITE, pb=LIME, pf=INK, cta=None):
+    def bottom(s, n, tot, label, tile=None, fg=WHITE, pb=None, pf=None, cta=None):
+        tile = tile or INK; pb = pb or LIME; pf = pf or INK
         s.rr(48, 1176, 1032, 1302, 44, tile); s.tx(96, 1240, label, F("JB", 40), fg, "lm")
         if cta: s.rr(734, 1203, 998, 1275, 36, pb); s.tx(866, 1240, cta, F("J", 33), pf, "mm")
         else:
             lw = F("JB", 40).getlength(label)/S; ax = 96+lw+48
             s.line([(ax-26, 1240), (ax+24, 1240)], fg, 7); s.line([(ax+6, 1222), (ax+24, 1240), (ax+6, 1258)], fg, 7)
             s.pill(996, 1240, f"{n} / {tot}", pb, pf, 30)
+    def logo(s, label, dark=False):
+        if FLIP:
+            s.tx(984, 92, "WeBelle", F("J", 54), WHITE if dark else INK, "ra"); pw = F("JB", 26).getlength(label)/S+48
+            s.pill(96+pw, 118, label, LIME if dark else INK, INK if dark else WHITE)
+        else:
+            s.tx(96, 92, "WeBelle", F("J", 54), WHITE if dark else INK); s.pill(984, 118, label, LIME if dark else INK, INK if dark else WHITE)
     def hero(s, bg, y1, label, dark=False):
-        s.rr(48, 48, 1032, y1, 44, bg); s.tx(96, 92, "WeBelle", F("J", 54), WHITE if dark else INK)
-        s.pill(984, 118, label, LIME if dark else INK, INK if dark else WHITE)
+        s.rr(48, 48, 1032, y1, 44, bg); s.logo(label, dark)
     def save(s, name): s.im.resize((1080, 1350), Image.LANCZOS).convert("RGB").save(name, "JPEG", quality=92)
 CY = (916+1160)/2
 COLS = [LIME, SKY, PEACH, LILAC, MINT, BUTTER, PINK]
@@ -59,9 +65,19 @@ def g_rtl(c, en="Home", ar="الرئيسية", **k):
 def g_ar(c, ar="", **k):
     c.rr(180, CY-90, 900, CY+90, 40, LILAC); c.tx(540, CY+6, ar, F("R", 78), INK, "mm", direction="rtl", language="ar")
 GR = {"chips": g_chips, "steps": g_steps, "rtl": g_rtl, "ar": g_ar}
+THEMES = {"A": dict(bg="#EDEFF5", ink="#14151A", lime="#C8FF3D", flip=False),
+ "B": dict(bg="#FFF3E2", ink="#14151A", lime="#C8FF3D", flip=True),
+ "C": dict(bg="#E4F3EC", ink="#0F2A22", lime="#FFE56B", flip=False),
+ "D": dict(bg="#F1ECFF", ink="#241A55", lime="#C8FF3D", flip=True),
+ "E": dict(bg="#E9F1FA", ink="#14151A", lime="#FFB9DD", flip=False)}
+FLIP = False
+def theme(k):
+    global BG, INK, LIME, COLS, FLIP
+    t = THEMES[k]; BG, INK, LIME, FLIP = t["bg"], t["ink"], t["lime"], t["flip"]; COLS = [LIME, SKY, PEACH, LILAC, MINT, BUTTER, PINK]
 def render(post, tag):
+    theme(post.get("theme", "A"))
     os.makedirs(OUT, exist_ok=True); cv = post["cover"]; n = 7
-    c = C(); c.rr(48, 48, 1032, 1160, 44, cv["color"]); c.tx(96, 92, "WeBelle", F("J", 54), INK); c.pill(984, 118, cv["pill"], INK, WHITE)
+    c = C(); c.rr(48, 48, 1032, 1160, 44, cv["color"]); c.logo(cv["pill"])
     c.rr(96, 200, 984, 480, 56, WHITE)
     g = cv["graphic"]; CYsave = CY
     globals()["CY"] = 340; GR[g["kind"]](c, **{k: v for k, v in g.items() if k != "kind"}); globals()["CY"] = CYsave

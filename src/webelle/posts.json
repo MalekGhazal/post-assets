@@ -527,5 +527,553 @@
    ],
    "body": "We build with the basics in place and connect your site to Google. Tell us about your business."
   }
+ },
+ "p6": {
+  "theme": "A",
+  "caption": "🏠 5 things every homepage needs\n\n1️⃣ A clear headline: what you do and who it's for\n2️⃣ Your main services, easy to find\n3️⃣ Proof people can trust: reviews, work or logos\n4️⃣ One clear next step\n5️⃣ Easy ways to reach you\n\nYour homepage is often the first thing a customer sees. Make it count.\n\nWant a homepage that explains your business clearly? Message us or visit webelle.ae 💚\n\nما تحتاجه كل صفحة رئيسية 🏠\n\n#WebDesign #Homepage #WebsiteDesign #WebDevelopment #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#C7E4FF",
+   "pill": "Homepage",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Logo",
+     "Offer",
+     "Proof"
+    ]
+   },
+   "head": [
+    "Every great",
+    "homepage."
+   ],
+   "ar": "ما تحتاجه كل صفحة رئيسية",
+   "sub": "5 things to include."
+  },
+  "slides": [
+   {
+    "color": "#C5F2DC",
+    "kicker": "Thing 1",
+    "head": [
+     "A clear",
+     "headline."
+    ],
+    "body": "Say what you do and who it's for within the first few seconds.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "What",
+      "Who"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Thing 2",
+    "head": [
+     "Your main",
+     "services."
+    ],
+    "body": "Show the key things you offer so visitors can find them fast.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Design",
+      "Build",
+      "Launch"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Thing 3",
+    "head": [
+     "Proof people",
+     "can trust."
+    ],
+    "body": "Add real reviews, past work or client logos to build confidence.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Reviews",
+      "Work",
+      "Logos"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Thing 4",
+    "head": [
+     "One clear",
+     "next step."
+    ],
+    "body": "Give visitors one obvious button, like Contact us or Book a call.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Contact",
+      "Book"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Thing 5",
+    "head": [
+     "Easy to",
+     "reach you."
+    ],
+    "body": "Show your phone, email and location where people expect to see them.",
+    "graphic": {
+     "kind": "ar",
+     "ar": "تواصل معنا"
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Need a",
+    "homepage?"
+   ],
+   "body": "We design and build homepages that explain your business clearly. Tell us about it."
+  }
+ },
+ "p7": {
+  "theme": "B",
+  "caption": "🚫 5 website mistakes that cost you customers\n\n1️⃣ Slow loading pages\n2️⃣ Hard to use on phones\n3️⃣ No clear next step\n4️⃣ Too much text\n5️⃣ Outdated information\n\nThe good news: every one of these can be fixed.\n\nNot sure what's holding your site back? Message us or visit webelle.ae 💚\n\nأخطاء شائعة في المواقع 🚫\n\n#WebDesign #WebsiteTips #WebDevelopment #UX #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#FFD3C2",
+   "pill": "Avoid this",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Slow",
+     "Messy",
+     "Hidden"
+    ]
+   },
+   "head": [
+    "Website",
+    "mistakes."
+   ],
+   "ar": "أخطاء شائعة في المواقع",
+   "sub": "5 that cost you customers."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Mistake 1",
+    "head": [
+     "Slow",
+     "loading."
+    ],
+    "body": "Pages that take too long can make visitors leave before they see anything.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Slow",
+      "Gone"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Mistake 2",
+    "head": [
+     "Hard to use",
+     "on phones."
+    ],
+    "body": "Many people browse on mobile, so tiny text and buttons lose them.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Tiny text",
+      "Small buttons"
+     ]
+    }
+   },
+   {
+    "color": "#C5F2DC",
+    "kicker": "Mistake 3",
+    "head": [
+     "No clear",
+     "next step."
+    ],
+    "body": "If visitors don't know what to do next, they usually do nothing.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Where?",
+      "What?"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Mistake 4",
+    "head": [
+     "Too much",
+     "text."
+    ],
+    "body": "Long walls of text are tiring. Short sections and clear headings work better.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Short",
+      "Clear"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Mistake 5",
+    "head": [
+     "Outdated",
+     "info."
+    ],
+    "body": "Old prices, photos or contact details make a business look inactive.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Prices",
+      "Photos",
+      "Phone"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Let's fix",
+    "your site."
+   ],
+   "body": "We review your website and tell you what to improve first. Message us to get started."
+  }
+ },
+ "p8": {
+  "theme": "C",
+  "caption": "🌐 Why your website should speak two languages\n\n1️⃣ Reach more people\n2️⃣ Build more trust\n3️⃣ Be found in both English and Arabic searches\n4️⃣ Show you care about every customer\n5️⃣ Let visitors switch in one tap\n\nIn the UAE, many customers like to read in their own language. Give them the choice.\n\nWant a bilingual website? Message us or visit webelle.ae 💚\n\nلماذا موقع بلغتين؟ 🌐\n\n#BilingualWebsite #ArabicWebsite #WebDesign #WebDevelopment #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#C5F2DC",
+   "pill": "Bilingual",
+   "graphic": {
+    "kind": "rtl",
+    "en": "Hello",
+    "ar": "مرحبا"
+   },
+   "head": [
+    "Why go",
+    "bilingual?"
+   ],
+   "ar": "لماذا موقع بلغتين؟",
+   "sub": "5 reasons for the UAE."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Reason 1",
+    "head": [
+     "Reach more",
+     "people."
+    ],
+    "body": "Visitors can read in the language they feel most comfortable with.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "English",
+      "Arabic"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Reason 2",
+    "head": [
+     "Build more",
+     "trust."
+    ],
+    "body": "Seeing their own language feels welcoming and professional.",
+    "graphic": {
+     "kind": "ar",
+     "ar": "أهلاً بك"
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Reason 3",
+    "head": [
+     "Be found in",
+     "both searches."
+    ],
+    "body": "People search in English and in Arabic, so both versions can be found.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Search",
+      "Find"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Reason 4",
+    "head": [
+     "Show you",
+     "care."
+    ],
+    "body": "A well-made bilingual site tells every customer they matter.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Care",
+      "Quality"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Reason 5",
+    "head": [
+     "Switch in",
+     "one tap."
+    ],
+    "body": "Visitors should move between languages easily without losing their place.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "EN",
+      "AR"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Ready to go",
+    "bilingual?"
+   ],
+   "body": "We build websites in English and Arabic, designed properly for both. Tell us about your project."
+  }
+ },
+ "p9": {
+  "theme": "D",
+  "caption": "🤝 5 questions to ask before hiring a web agency\n\n1️⃣ Can I see your past work?\n2️⃣ What's the timeline?\n3️⃣ Who will I talk to?\n4️⃣ What's included?\n5️⃣ What happens after launch?\n\nGood answers now save a lot of surprises later.\n\nHappy to answer all five. Message us or visit webelle.ae 💚\n\nأسئلة قبل التعاقد مع شركة مواقع 🤝\n\n#WebAgency #WebDesign #WebDevelopment #SmallBusiness #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#D9D2FF",
+   "pill": "Hiring tips",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Who",
+     "How",
+     "When"
+    ]
+   },
+   "head": [
+    "Questions to",
+    "ask first."
+   ],
+   "ar": "أسئلة قبل التعاقد",
+   "sub": "Before you hire an agency."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Question 1",
+    "head": [
+     "Can I see",
+     "past work?"
+    ],
+    "body": "Real examples show their style and the quality you can expect.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Work",
+      "Style"
+     ]
+    }
+   },
+   {
+    "color": "#C5F2DC",
+    "kicker": "Question 2",
+    "head": [
+     "What's the",
+     "timeline?"
+    ],
+    "body": "Ask for clear stages and dates so you know what to expect.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Plan",
+      "Dates"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Question 3",
+    "head": [
+     "Who do I",
+     "talk to?"
+    ],
+    "body": "One point of contact keeps things simple and moving.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "One",
+      "Contact"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Question 4",
+    "head": [
+     "What's",
+     "included?"
+    ],
+    "body": "Check design, content, hosting and support so there are no surprises.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Design",
+      "Hosting",
+      "Support"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Question 5",
+    "head": [
+     "After",
+     "launch?"
+    ],
+    "body": "Ask what updates and support you get once the site is live.",
+    "graphic": {
+     "kind": "ar",
+     "ar": "ما بعد الإطلاق"
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Ask us",
+    "anything."
+   ],
+   "body": "We're happy to answer all five. Message us about your project."
+  }
+ },
+ "p10": {
+  "theme": "E",
+  "caption": "✨ 5 simple tips to make your website feel premium\n\n1️⃣ Give it breathing room\n2️⃣ Use two fonts at most\n3️⃣ Stick to a few colors\n4️⃣ Use real photos\n5️⃣ Keep everything consistent\n\nPremium is mostly about restraint. Small choices add up.\n\nWant your site to look the part? Message us or visit webelle.ae 💚\n\nاجعل موقعك يبدو احترافيًا ✨\n\n#WebDesign #UIDesign #Branding #WebsiteDesign #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#FFE9A8",
+   "pill": "Design tips",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Space",
+     "Type",
+     "Color"
+    ]
+   },
+   "head": [
+    "Make it feel",
+    "premium."
+   ],
+   "ar": "اجعل موقعك احترافيًا",
+   "sub": "5 simple design tips."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Tip 1",
+    "head": [
+     "Give it",
+     "breathing room."
+    ],
+    "body": "White space makes content easier to read and looks more refined.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Space",
+      "Calm"
+     ]
+    }
+   },
+   {
+    "color": "#C5F2DC",
+    "kicker": "Tip 2",
+    "head": [
+     "Two fonts,",
+     "at most."
+    ],
+    "body": "Fewer fonts feel consistent and professional.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Heading",
+      "Body"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Tip 3",
+    "head": [
+     "Stick to a",
+     "few colors."
+    ],
+    "body": "A small, consistent palette looks intentional.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Main",
+      "Accent",
+      "Neutral"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Tip 4",
+    "head": [
+     "Use real",
+     "photos."
+    ],
+    "body": "Real images of your team and work feel more genuine than generic ones.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Team",
+      "Work"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Tip 5",
+    "head": [
+     "Keep it",
+     "consistent."
+    ],
+    "body": "Use the same buttons, spacing and style on every page.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Buttons",
+      "Spacing"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Want it to",
+    "look the part?"
+   ],
+   "body": "We design clean, premium-feeling websites. Tell us about your business."
+  }
  }
 }
