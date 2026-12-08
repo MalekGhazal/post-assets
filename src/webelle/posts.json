@@ -1075,5 +1075,557 @@
    ],
    "body": "We design clean, premium-feeling websites. Tell us about your business."
   }
+ },
+ "p11": {
+  "theme": "F",
+  "caption": "💰 What affects the cost of a website?\n\n1️⃣ Number of pages\n2️⃣ Custom design or template\n3️⃣ Features you need\n4️⃣ Content and photos\n5️⃣ One language or two\n\nKnowing these up front makes planning (and quotes) much simpler.\n\nWant a clear quote for your project? Message us or visit webelle.ae 💚\n\nما الذي يحدد تكلفة الموقع؟ 💰\n\n#WebDesign #WebDevelopment #WebsiteCost #SmallBusiness #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#FFD3C2",
+   "pill": "Planning",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Pages",
+     "Design",
+     "Features"
+    ]
+   },
+   "head": [
+    "What affects",
+    "website cost?"
+   ],
+   "ar": "ما الذي يحدد تكلفة الموقع؟",
+   "sub": "5 things to plan for."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Factor 1",
+    "head": [
+     "Number of",
+     "pages."
+    ],
+    "body": "More pages means more design, content and testing.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Few",
+      "Many"
+     ]
+    }
+   },
+   {
+    "color": "#C5F2DC",
+    "kicker": "Factor 2",
+    "head": [
+     "Custom or",
+     "template."
+    ],
+    "body": "A fully custom design takes more time than adapting a template.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Custom",
+      "Template"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Factor 3",
+    "head": [
+     "Features you",
+     "need."
+    ],
+    "body": "Bookings, payments or logins add extra work compared to a simple site.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Booking",
+      "Payments",
+      "Login"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Factor 4",
+    "head": [
+     "Content and",
+     "photos."
+    ],
+    "body": "Writing and photography take time, whether you or we handle them.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Text",
+      "Photos"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Factor 5",
+    "head": [
+     "One language",
+     "or two."
+    ],
+    "body": "A bilingual site needs both languages written and designed properly.",
+    "graphic": {
+     "kind": "ar",
+     "ar": "عربي وإنجليزي"
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Get a clear",
+    "quote."
+   ],
+   "body": "Tell us what you need and we'll explain the options simply."
+  }
+ },
+ "p12": {
+  "theme": "G",
+  "caption": "📱 Is your website mobile-friendly? 5 quick checks\n\n1️⃣ Text you can read without zooming\n2️⃣ Buttons you can tap easily\n3️⃣ A menu that works\n4️⃣ Images that fit the screen\n5️⃣ Forms that are easy to finish\n\nOpen your site on your phone and try all five.\n\nWant a site that works great on phones? Message us or visit webelle.ae 💚\n\nهل موقعك مناسب للجوال؟ 📱\n\n#MobileFirst #WebDesign #ResponsiveDesign #WebDevelopment #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#C5F2DC",
+   "pill": "Mobile",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Tap",
+     "Scroll",
+     "Read"
+    ]
+   },
+   "head": [
+    "Is it",
+    "mobile-friendly?"
+   ],
+   "ar": "هل موقعك مناسب للجوال؟",
+   "sub": "5 quick checks."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Check 1",
+    "head": [
+     "Text you can",
+     "read."
+    ],
+    "body": "Text should be readable without zooming in.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "No zoom",
+      "Clear"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Check 2",
+    "head": [
+     "Buttons you",
+     "can tap."
+    ],
+    "body": "Buttons need enough space so thumbs hit the right one.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Big",
+      "Spaced"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Check 3",
+    "head": [
+     "A menu that",
+     "works."
+    ],
+    "body": "The menu should open easily and show the main pages.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Open",
+      "Close"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Check 4",
+    "head": [
+     "Images that",
+     "fit."
+    ],
+    "body": "Pictures should resize to the screen and load quickly.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Fit",
+      "Fast"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Check 5",
+    "head": [
+     "Forms that are",
+     "easy."
+    ],
+    "body": "Short forms with clear fields are quicker to finish on a phone.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Short",
+      "Clear"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Make it work",
+    "on phones."
+   ],
+   "body": "We design every website mobile-first. Tell us about your project."
+  }
+ },
+ "p13": {
+  "theme": "H",
+  "caption": "✍️ Website copy that works: 5 simple tips\n\n1️⃣ Lead with the benefit\n2️⃣ Use plain words\n3️⃣ Keep it short\n4️⃣ Speak to one reader\n5️⃣ End with an action\n\nGood copy sounds like a helpful person, not a brochure.\n\nNeed clear English and Arabic copy for your site? Message us or visit webelle.ae 💚\n\nاكتب محتوى موقعك بوضوح ✍️\n\n#WebsiteCopy #Copywriting #WebDesign #ContentWriting #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#FFE9A8",
+   "pill": "Writing",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Clear",
+     "Short",
+     "Useful"
+    ]
+   },
+   "head": [
+    "Website copy",
+    "that works."
+   ],
+   "ar": "اكتب محتوى موقعك بوضوح",
+   "sub": "5 simple writing tips."
+  },
+  "slides": [
+   {
+    "color": "#C5F2DC",
+    "kicker": "Tip 1",
+    "head": [
+     "Lead with",
+     "the benefit."
+    ],
+    "body": "Tell visitors what they gain before you explain how it works.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Gain",
+      "How"
+     ]
+    }
+   },
+   {
+    "color": "#C7E4FF",
+    "kicker": "Tip 2",
+    "head": [
+     "Use plain",
+     "words."
+    ],
+    "body": "Simple language is easier to read and easier to trust.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Simple",
+      "Clear"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Tip 3",
+    "head": [
+     "Keep",
+     "it short."
+    ],
+    "body": "Short sentences and short paragraphs are easier on the eyes.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Short",
+      "Easy"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Tip 4",
+    "head": [
+     "Speak to",
+     "one reader."
+    ],
+    "body": "Write as if you're talking to one customer, using you and your.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "You",
+      "Your"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Tip 5",
+    "head": [
+     "End with",
+     "an action."
+    ],
+    "body": "Finish each page with a clear next step.",
+    "graphic": {
+     "kind": "ar",
+     "ar": "تواصل معنا اليوم"
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Need the",
+    "right words?"
+   ],
+   "body": "We help write clear English and Arabic copy for your website."
+  }
+ },
+ "p14": {
+  "theme": "I",
+  "caption": "🚀 Website launch checklist: 5 things to check\n\n1️⃣ Test every form\n2️⃣ Click every link\n3️⃣ Check on real phones\n4️⃣ Set up analytics\n5️⃣ Back it up\n\nA few minutes of checking can save you a lot of headaches.\n\nLaunching soon? Let's talk. Message us or visit webelle.ae 💚\n\nقائمة قبل إطلاق الموقع 🚀\n\n#WebsiteLaunch #WebDevelopment #WebDesign #Checklist #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#D9D2FF",
+   "pill": "Launch",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Test",
+     "Check",
+     "Go"
+    ]
+   },
+   "head": [
+    "Website launch",
+    "checklist."
+   ],
+   "ar": "قائمة قبل إطلاق الموقع",
+   "sub": "5 things to check."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Step 1",
+    "head": [
+     "Test every",
+     "form."
+    ],
+    "body": "Send yourself a test message to make sure it arrives.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Send",
+      "Receive"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Step 2",
+    "head": [
+     "Click every",
+     "link."
+    ],
+    "body": "Broken links frustrate visitors, so check each page.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Menu",
+      "Buttons",
+      "Footer"
+     ]
+    }
+   },
+   {
+    "color": "#C5F2DC",
+    "kicker": "Step 3",
+    "head": [
+     "Check on real",
+     "phones."
+    ],
+    "body": "Open the site on different phones and browsers.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Phone",
+      "Tablet",
+      "Laptop"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Step 4",
+    "head": [
+     "Set up",
+     "analytics."
+    ],
+    "body": "Track visits so you can see what's working after launch.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Visits",
+      "Clicks"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Step 5",
+    "head": [
+     "Back it",
+     "up."
+    ],
+    "body": "Keep a copy of your site so you can restore it if needed.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Backup",
+      "Safe"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Launching",
+    "soon?"
+   ],
+   "body": "We test everything before your site goes live. Let's talk about your launch."
+  }
+ },
+ "p15": {
+  "theme": "J",
+  "caption": "🔐 Domain, hosting and SSL, explained simply\n\n1️⃣ Domain: your web address\n2️⃣ Hosting: where your site lives\n3️⃣ SSL: the padlock that keeps data safer\n4️⃣ Make sure you own your domain\n5️⃣ Renew on time\n\nThree small things that keep your website online and trusted.\n\nWant us to handle the technical side? Message us or visit webelle.ae 💚\n\nأساسيات الدومين والاستضافة 🔐\n\n#Domain #WebHosting #SSL #WebDevelopment #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#C5F2DC",
+   "pill": "Basics",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Domain",
+     "Host",
+     "SSL"
+    ]
+   },
+   "head": [
+    "Domain, hosting",
+    "and SSL."
+   ],
+   "ar": "أساسيات الدومين والاستضافة",
+   "sub": "Explained simply."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Basic 1",
+    "head": [
+     "Domain",
+     "name."
+    ],
+    "body": "Your web address, like yourbusiness.com. People type it to find you.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Name",
+      "Address"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Basic 2",
+    "head": [
+     "Where it",
+     "lives."
+    ],
+    "body": "Hosting is the computer that keeps your website online.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Online",
+      "Always on"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Basic 3",
+    "head": [
+     "SSL",
+     "certificate."
+    ],
+    "body": "It adds the padlock and keeps visitors' data safer.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Padlock",
+      "Secure"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Basic 4",
+    "head": [
+     "You should",
+     "own it."
+    ],
+    "body": "Make sure the domain is registered in your name or your company's.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Yours",
+      "Company"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Basic 5",
+    "head": [
+     "Renew",
+     "on time."
+    ],
+    "body": "Set reminders so your domain doesn't expire by accident.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Remind",
+      "Renew"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Need it set",
+    "up?"
+   ],
+   "body": "We handle domain, hosting and SSL so you don't have to. Message us."
+  }
  }
 }

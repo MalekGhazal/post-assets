@@ -69,7 +69,12 @@ THEMES = {"A": dict(bg="#EDEFF5", ink="#14151A", lime="#C8FF3D", flip=False),
  "B": dict(bg="#FFF3E2", ink="#14151A", lime="#C8FF3D", flip=True),
  "C": dict(bg="#E4F3EC", ink="#0F2A22", lime="#FFE56B", flip=False),
  "D": dict(bg="#F1ECFF", ink="#241A55", lime="#C8FF3D", flip=True),
- "E": dict(bg="#E9F1FA", ink="#14151A", lime="#FFB9DD", flip=False)}
+ "E": dict(bg="#E9F1FA", ink="#14151A", lime="#FFB9DD", flip=False),
+ "F": dict(bg="#FFEFEA", ink="#2B1420", lime="#C7E4FF", flip=False),
+ "G": dict(bg="#EAF7F7", ink="#0B2F33", lime="#C8FF3D", flip=True),
+ "H": dict(bg="#F7F0E3", ink="#2A2113", lime="#FFC7E4", flip=False),
+ "I": dict(bg="#EDEBFF", ink="#14151A", lime="#C5F2DC", flip=True),
+ "J": dict(bg="#F2F4EA", ink="#1D2410", lime="#FFE56B", flip=False)}
 FLIP = False
 def theme(k):
     global BG, INK, LIME, COLS, FLIP
