@@ -1568,5 +1568,545 @@
    }
   ],
   "cta": {}
+ },
+ "p16": {
+  "layout": "N",
+  "pat": "grid",
+  "theme": "N1",
+  "caption": "How long should a clip be? ⏱️\n\n1️⃣ Get to the point fast\n2️⃣ One clip, one idea\n3️⃣ Cut the filler words\n4️⃣ Stop when the point is made\n5️⃣ Test different lengths\n\nكم يجب أن يكون طول الكليب؟\n\nWant clips like this from your long videos?\nBook your free call with SADA 👇\nsadaclips.com\n\n#clipping #shortform #contentcreators #videoediting #SADA #dubai",
+  "cover": {
+   "head": [
+    "HOW LONG",
+    "SHOULD A",
+    "CLIP BE?"
+   ],
+   "ar": "كم يجب أن يكون طول الكليب؟",
+   "arsub": "خمس نصائح بسيطة"
+  },
+  "slides": [
+   {
+    "k": "Tip 1",
+    "h": [
+     "GET TO",
+     [
+      "",
+      "THE POINT",
+      ""
+     ],
+     "FAST"
+    ],
+    "b": "Start with the main idea, not a long introduction.",
+    "g": "bars",
+    "ar": [
+     "ادخل في الفكرة مباشرة",
+     "بدون مقدمة طويلة."
+    ]
+   },
+   {
+    "k": "Tip 2",
+    "h": [
+     "ONE CLIP",
+     [
+      "",
+      "ONE",
+      ""
+     ],
+     "IDEA"
+    ],
+    "b": "Cover a single point so viewers can follow easily.",
+    "g": "tiles",
+    "ar": [
+     "كليب واحد، فكرة واحدة",
+     "ليسهل فهمها."
+    ]
+   },
+   {
+    "k": "Tip 3",
+    "h": [
+     "CUT THE",
+     [
+      "",
+      "FILLER",
+      ""
+     ],
+     "WORDS"
+    ],
+    "b": "Remove pauses and repeated phrases that slow the clip.",
+    "g": "dots",
+    "ar": [
+     "احذف الحشو",
+     "والتكرار."
+    ]
+   },
+   {
+    "k": "Tip 4",
+    "h": [
+     "STOP WHEN",
+     [
+      "",
+      "THE POINT",
+      ""
+     ],
+     "IS MADE"
+    ],
+    "b": "Let the idea decide the length, not a fixed number.",
+    "g": "chart",
+    "ar": [
+     "الفكرة تحدد الطول",
+     "وليس رقمًا ثابتًا."
+    ]
+   },
+   {
+    "k": "Tip 5",
+    "h": [
+     "TEST",
+     [
+      "",
+      "DIFFERENT",
+      ""
+     ],
+     "LENGTHS"
+    ],
+    "b": "Compare results and keep what your audience watches to the end.",
+    "g": "phones",
+    "ar": [
+     "جرّب أطوالًا مختلفة",
+     "واحتفظ بالأفضل."
+    ]
+   }
+  ],
+  "cta": {}
+ },
+ "p17": {
+  "layout": "N",
+  "pat": "dots",
+  "theme": "N2",
+  "caption": "How to brief a UGC creator in 5 lines. 📝\n\n1️⃣ Say who it's for\n2️⃣ Share the main message\n3️⃣ Show the product\n4️⃣ Set the tone and style\n5️⃣ Add do's and don'ts\n\nكيف تكتب بريفًا واضحًا للمبدع؟\n\nWant clips like this from your long videos?\nBook your free call with SADA 👇\nsadaclips.com\n\n#UGC #contentcreators #brandstrategy #shortform #SADA #dubai",
+  "cover": {
+   "head": [
+    "BRIEF A",
+    "CREATOR",
+    "IN 5 LINES."
+   ],
+   "ar": "كيف تكتب بريفًا للمبدع؟",
+   "arsub": "UGC بخمس نقاط"
+  },
+  "slides": [
+   {
+    "k": "Tip 1",
+    "h": [
+     "SAY WHO",
+     [
+      "",
+      "IT'S",
+      ""
+     ],
+     "FOR"
+    ],
+    "b": "Describe your audience and what they care about.",
+    "g": "bars",
+    "ar": [
+     "حدّد جمهورك",
+     "وما يهمه."
+    ]
+   },
+   {
+    "k": "Tip 2",
+    "h": [
+     "SHARE THE",
+     [
+      "",
+      "MAIN",
+      ""
+     ],
+     "MESSAGE"
+    ],
+    "b": "One clear point per video works best.",
+    "g": "tiles",
+    "ar": [
+     "رسالة واحدة واضحة",
+     "لكل فيديو."
+    ]
+   },
+   {
+    "k": "Tip 3",
+    "h": [
+     "SHOW",
+     [
+      "",
+      "THE",
+      ""
+     ],
+     "PRODUCT"
+    ],
+    "b": "Explain what must appear on screen and how.",
+    "g": "dots",
+    "ar": [
+     "وضّح ما يجب أن يظهر",
+     "على الشاشة."
+    ]
+   },
+   {
+    "k": "Tip 4",
+    "h": [
+     "SET THE",
+     [
+      "",
+      "TONE",
+      ""
+     ],
+     "AND STYLE"
+    ],
+    "b": "Casual, funny or serious: say how it should feel.",
+    "g": "chart",
+    "ar": [
+     "حدّد النبرة والأسلوب",
+     "عفوي أو جاد."
+    ]
+   },
+   {
+    "k": "Tip 5",
+    "h": [
+     "ADD",
+     [
+      "",
+      "DO'S",
+      ""
+     ],
+     "AND DON'TS"
+    ],
+    "b": "List the words and claims to use and to avoid.",
+    "g": "phones",
+    "ar": [
+     "اذكر ما يجب فعله",
+     "وما يجب تجنبه."
+    ]
+   }
+  ],
+  "cta": {}
+ },
+ "p18": {
+  "layout": "N",
+  "pat": "stripes",
+  "theme": "N3",
+  "caption": "One talk, a week of content. 🗓️\n\n1️⃣ Pick the key moments\n2️⃣ Cut short clips from each\n3️⃣ Add captions and titles\n4️⃣ Spread the posts\n5️⃣ Link back to the full talk\n\nمن ندوة واحدة إلى محتوى لأسبوع كامل\n\nWant clips like this from your long videos?\nBook your free call with SADA 👇\nsadaclips.com\n\n#repurposing #clipping #contentstrategy #podcast #SADA #dubai",
+  "cover": {
+   "head": [
+    "ONE TALK,",
+    "A WEEK OF",
+    "CONTENT."
+   ],
+   "ar": "من ندوة واحدة إلى محتوى أسبوع",
+   "arsub": "طريقة بسيطة"
+  },
+  "slides": [
+   {
+    "k": "Tip 1",
+    "h": [
+     "PICK THE",
+     [
+      "",
+      "KEY",
+      ""
+     ],
+     "MOMENTS"
+    ],
+    "b": "Find the parts where you share a clear tip or story.",
+    "g": "bars",
+    "ar": [
+     "اختر اللحظات المهمة",
+     "نصيحة أو قصة واضحة."
+    ]
+   },
+   {
+    "k": "Tip 2",
+    "h": [
+     "CUT SHORT",
+     [
+      "",
+      "CLIPS",
+      ""
+     ],
+     "FROM EACH"
+    ],
+    "b": "Turn each moment into its own short video.",
+    "g": "tiles",
+    "ar": [
+     "حوّل كل لحظة",
+     "إلى كليب قصير."
+    ]
+   },
+   {
+    "k": "Tip 3",
+    "h": [
+     "ADD",
+     [
+      "",
+      "CAPTIONS",
+      ""
+     ],
+     "AND TITLES"
+    ],
+    "b": "Make clips easy to follow even with the sound off.",
+    "g": "dots",
+    "ar": [
+     "أضف ترجمة وعناوين",
+     "لتُفهم بدون صوت."
+    ]
+   },
+   {
+    "k": "Tip 4",
+    "h": [
+     "SPREAD",
+     [
+      "",
+      "THE",
+      ""
+     ],
+     "POSTS"
+    ],
+    "b": "Post one clip a day instead of everything at once.",
+    "g": "chart",
+    "ar": [
+     "انشر كليبًا كل يوم",
+     "بدل نشر الكل مرة واحدة."
+    ]
+   },
+   {
+    "k": "Tip 5",
+    "h": [
+     "LINK BACK",
+     [
+      "",
+      "TO THE",
+      ""
+     ],
+     "FULL TALK"
+    ],
+    "b": "Send interested viewers to the full video.",
+    "g": "phones",
+    "ar": [
+     "وجّه المهتمين",
+     "إلى الفيديو الكامل."
+    ]
+   }
+  ],
+  "cta": {}
+ },
+ "p19": {
+  "layout": "N",
+  "pat": "rings",
+  "theme": "N4",
+  "caption": "Arabic + English clips. 🌍\n\n1️⃣ Know your audience\n2️⃣ Add bilingual captions\n3️⃣ Mind the text direction\n4️⃣ Keep the same message\n5️⃣ Test each version\n\nكليبات بالعربية والإنجليزية\n\nWant clips like this from your long videos?\nBook your free call with SADA 👇\nsadaclips.com\n\n#bilingual #arabiccontent #clipping #shortform #SADA #dubai",
+  "cover": {
+   "head": [
+    "ARABIC +",
+    "ENGLISH",
+    "CLIPS."
+   ],
+   "ar": "كليبات بالعربية والإنجليزية",
+   "arsub": "جمهوران، فيديو واحد"
+  },
+  "slides": [
+   {
+    "k": "Tip 1",
+    "h": [
+     "KNOW",
+     [
+      "",
+      "YOUR",
+      ""
+     ],
+     "AUDIENCE"
+    ],
+    "b": "Decide which language each audience prefers.",
+    "g": "bars",
+    "ar": [
+     "اعرف جمهورك",
+     "واللغة التي يفضلها."
+    ]
+   },
+   {
+    "k": "Tip 2",
+    "h": [
+     "ADD",
+     [
+      "",
+      "BILINGUAL",
+      ""
+     ],
+     "CAPTIONS"
+    ],
+    "b": "Show Arabic and English text so more people can follow.",
+    "g": "tiles",
+    "ar": [
+     "ترجمة بلغتين",
+     "ليتابعك أكثر الناس."
+    ]
+   },
+   {
+    "k": "Tip 3",
+    "h": [
+     "MIND THE",
+     [
+      "",
+      "TEXT",
+      ""
+     ],
+     "DIRECTION"
+    ],
+    "b": "Arabic reads right to left, so check the layout.",
+    "g": "dots",
+    "ar": [
+     "العربية تُقرأ من اليمين",
+     "راجع التصميم جيدًا."
+    ]
+   },
+   {
+    "k": "Tip 4",
+    "h": [
+     "KEEP THE",
+     [
+      "",
+      "SAME",
+      ""
+     ],
+     "MESSAGE"
+    ],
+    "b": "Translate the idea, not just the words.",
+    "g": "chart",
+    "ar": [
+     "انقل الفكرة",
+     "وليس الكلمات فقط."
+    ]
+   },
+   {
+    "k": "Tip 5",
+    "h": [
+     "TEST",
+     [
+      "",
+      "EACH",
+      ""
+     ],
+     "VERSION"
+    ],
+    "b": "See which language gets more views and replies.",
+    "g": "phones",
+    "ar": [
+     "قارن النتائج",
+     "بين النسختين."
+    ]
+   }
+  ],
+  "cta": {}
+ },
+ "p20": {
+  "layout": "N",
+  "pat": "checks",
+  "theme": "N5",
+  "caption": "A simple weekly clip plan. 🗓️\n\n1️⃣ Monday: pick the video\n2️⃣ Tuesday: find the moments\n3️⃣ Wednesday: edit the clips\n4️⃣ Thursday: review and post\n5️⃣ Friday: check results\n\nخطة أسبوعية بسيطة للكليبات\n\nWant clips like this from your long videos?\nBook your free call with SADA 👇\nsadaclips.com\n\n#contentplanning #clipping #shortform #contentcreators #SADA #dubai",
+  "cover": {
+   "head": [
+    "A WEEKLY",
+    "CLIP",
+    "PLAN."
+   ],
+   "ar": "خطة أسبوعية بسيطة للكليبات",
+   "arsub": "خمسة أيام"
+  },
+  "slides": [
+   {
+    "k": "Tip 1",
+    "h": [
+     "MONDAY:",
+     [
+      "",
+      "PICK",
+      ""
+     ],
+     "THE VIDEO"
+    ],
+    "b": "Choose the long video you want to turn into clips.",
+    "g": "bars",
+    "ar": [
+     "الاثنين: اختر الفيديو",
+     "الذي ستحوّله إلى كليبات."
+    ]
+   },
+   {
+    "k": "Tip 2",
+    "h": [
+     "TUESDAY:",
+     [
+      "",
+      "FIND",
+      ""
+     ],
+     "THE MOMENTS"
+    ],
+    "b": "Mark the best parts to cut.",
+    "g": "tiles",
+    "ar": [
+     "الثلاثاء: حدّد",
+     "أفضل اللحظات."
+    ]
+   },
+   {
+    "k": "Tip 3",
+    "h": [
+     "WEDNESDAY:",
+     [
+      "",
+      "EDIT",
+      ""
+     ],
+     "THE CLIPS"
+    ],
+    "b": "Trim, add captions and check the sound.",
+    "g": "dots",
+    "ar": [
+     "الأربعاء: المونتاج",
+     "والترجمة والصوت."
+    ]
+   },
+   {
+    "k": "Tip 4",
+    "h": [
+     "THURSDAY:",
+     [
+      "",
+      "REVIEW",
+      ""
+     ],
+     "AND POST"
+    ],
+    "b": "Check everything once more, then post the first clips.",
+    "g": "chart",
+    "ar": [
+     "الخميس: راجع وانشر",
+     "أول الكليبات."
+    ]
+   },
+   {
+    "k": "Tip 5",
+    "h": [
+     "FRIDAY:",
+     [
+      "",
+      "CHECK",
+      ""
+     ],
+     "RESULTS"
+    ],
+    "b": "Look at views and plan next week.",
+    "g": "phones",
+    "ar": [
+     "الجمعة: راجع النتائج",
+     "وخطط للأسبوع القادم."
+    ]
+   }
+  ],
+  "cta": {}
  }
 }

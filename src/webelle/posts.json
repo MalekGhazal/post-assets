@@ -1627,5 +1627,565 @@
    ],
    "body": "We handle domain, hosting and SSL so you don't have to. Message us."
   }
+ },
+ "p16": {
+  "layout": "N",
+  "pat": "dots",
+  "caption": "🐢➡️⚡ Make your website faster: 5 simple fixes\n\n1️⃣ Compress your images\n2️⃣ Remove what you don't use\n3️⃣ Choose good hosting\n4️⃣ Use caching\n5️⃣ Test on a phone\n\nA faster website is easier to use and easier to love.\n\nWant help? Message us or visit webelle.ae 💚\n\nاجعل موقعك أسرع ⚡\n\n#WebsiteSpeed #WebDevelopment #DubaiBusiness #UAE #WebDesign #WeBelle",
+  "cover": {
+   "color": "#C5F2DC",
+   "pill": "Speed",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Fast",
+     "Light",
+     "Smooth"
+    ]
+   },
+   "head": [
+    "Make your",
+    "website faster."
+   ],
+   "ar": "اجعل موقعك أسرع",
+   "sub": "5 simple fixes."
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Fix 1",
+    "head": [
+     "Compress",
+     "images."
+    ],
+    "body": "Big photos are one of the most common reasons pages load slowly.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Smaller",
+      "Faster"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Fix 2",
+    "head": [
+     "Remove what",
+     "you don't use."
+    ],
+    "body": "Delete extra plugins, scripts and tools that are not needed.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Fewer",
+      "Cleaner"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Fix 3",
+    "head": [
+     "Choose good",
+     "hosting."
+    ],
+    "body": "Cheap, overcrowded hosting can slow everything down.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Hosting",
+      "Stable"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Fix 4",
+    "head": [
+     "Use",
+     "caching."
+    ],
+    "body": "Caching saves a ready copy of your pages so they open sooner.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Saved",
+      "Ready"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Fix 5",
+    "head": [
+     "Test on",
+     "a phone."
+    ],
+    "body": "Check your speed on mobile data, not only on office wifi.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Mobile",
+      "Test"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Want a faster",
+    "website?"
+   ],
+   "body": "We build clean, fast websites in English and Arabic."
+  }
+ },
+ "p17": {
+  "layout": "N",
+  "pat": "stripes",
+  "caption": "📬 A contact page that gets messages: 5 simple tips\n\n1️⃣ Make it easy to find\n2️⃣ Keep the form short\n3️⃣ Offer other ways to reach you\n4️⃣ Show where you are\n5️⃣ Reply when you say you will\n\nMake it simple for people to say hello.\n\nWant a better contact page? Message us or visit webelle.ae 💚\n\nصفحة تواصل واضحة تجلب لك رسائل أكثر 📬\n\n#ContactPage #WebDesign #DubaiBusiness #UAE #SmallBusiness #WeBelle",
+  "cover": {
+   "color": "#FFE9A8",
+   "pill": "Contact",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Clear",
+     "Short",
+     "Easy"
+    ]
+   },
+   "head": [
+    "A contact page",
+    "that works."
+   ],
+   "ar": "صفحة تواصل تجلب الرسائل",
+   "sub": "5 simple tips."
+  },
+  "slides": [
+   {
+    "color": "#FFD3C2",
+    "kicker": "Tip 1",
+    "head": [
+     "Make it easy",
+     "to find."
+    ],
+    "body": "Put Contact in your main menu and in your footer.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Menu",
+      "Footer"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Tip 2",
+    "head": [
+     "Keep the form",
+     "short."
+    ],
+    "body": "Name, email and message are usually enough to start.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Name",
+      "Email"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Tip 3",
+    "head": [
+     "Offer other",
+     "options."
+    ],
+    "body": "Add phone, WhatsApp and email for people who prefer them.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Phone",
+      "WhatsApp"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Tip 4",
+    "head": [
+     "Show where",
+     "you are."
+    ],
+    "body": "An address and a map help local customers trust you.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Address",
+      "Map"
+     ]
+    }
+   },
+   {
+    "color": "#C7E4FF",
+    "kicker": "Tip 5",
+    "head": [
+     "Reply",
+     "on time."
+    ],
+    "body": "Tell visitors when to expect an answer, then keep that promise.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Promise",
+      "Reply"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Let's talk",
+    "about yours."
+   ],
+   "body": "Tell us about your business and we will suggest the next step."
+  }
+ },
+ "p18": {
+  "layout": "N",
+  "pat": "grid",
+  "caption": "🛠️ Website care after launch: 5 basics\n\n1️⃣ Keep it updated\n2️⃣ Back it up\n3️⃣ Test forms and links\n4️⃣ Refresh your content\n5️⃣ Protect access\n\nA website works best when someone looks after it.\n\nNeed help? Message us or visit webelle.ae 💚\n\nالعناية بموقعك بعد الإطلاق 🛠️\n\n#WebsiteMaintenance #WebDevelopment #DubaiBusiness #UAE #WebDesign #WeBelle",
+  "cover": {
+   "color": "#C7E4FF",
+   "pill": "Care",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Update",
+     "Back up",
+     "Check"
+    ]
+   },
+   "head": [
+    "Website care",
+    "after launch."
+   ],
+   "ar": "العناية بالموقع بعد الإطلاق",
+   "sub": "5 basics."
+  },
+  "slides": [
+   {
+    "color": "#D9D2FF",
+    "kicker": "Basic 1",
+    "head": [
+     "Keep it",
+     "updated."
+    ],
+    "body": "Software and plugins need regular updates to stay safe.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Update",
+      "Safe"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Basic 2",
+    "head": [
+     "Back it",
+     "up."
+    ],
+    "body": "Keep copies so you can restore the site if something breaks.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Copy",
+      "Restore"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Basic 3",
+    "head": [
+     "Test forms",
+     "and links."
+    ],
+    "body": "Make sure forms still send and links still work.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Forms",
+      "Links"
+     ]
+    }
+   },
+   {
+    "color": "#C7E4FF",
+    "kicker": "Basic 4",
+    "head": [
+     "Refresh",
+     "your content."
+    ],
+    "body": "Update prices, hours and photos when they change.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Prices",
+      "Photos"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Basic 5",
+    "head": [
+     "Protect",
+     "access."
+    ],
+    "body": "Use strong passwords and give access only to people who need it.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Strong",
+      "Limited"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Need someone to",
+    "look after it?"
+   ],
+   "body": "We can help keep your website updated and running smoothly."
+  }
+ },
+ "p19": {
+  "layout": "N",
+  "pat": "rings",
+  "caption": "🎨 Colors and fonts that work: 5 design basics\n\n1️⃣ Pick one main color\n2️⃣ Keep fonts to two\n3️⃣ Check the contrast\n4️⃣ Match your Arabic font\n5️⃣ Stay consistent\n\nSimple choices make a brand easier to remember.\n\nWant a website that looks like you? Message us or visit webelle.ae 💚\n\nألوان وخطوط تناسب علامتك 🎨\n\n#BrandDesign #WebDesign #Branding #DubaiBusiness #UAE #WeBelle",
+  "cover": {
+   "color": "#FFD3C2",
+   "pill": "Brand",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Color",
+     "Type",
+     "Style"
+    ]
+   },
+   "head": [
+    "Colors and fonts",
+    "that work."
+   ],
+   "ar": "ألوان وخطوط تناسب علامتك",
+   "sub": "5 design basics."
+  },
+  "slides": [
+   {
+    "color": "#FFE9A8",
+    "kicker": "Basic 1",
+    "head": [
+     "Pick one",
+     "main color."
+    ],
+    "body": "Choose a color that fits your brand and use it often.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Main",
+      "Brand"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Basic 2",
+    "head": [
+     "Keep fonts",
+     "to two."
+    ],
+    "body": "One font for titles and one for text is usually enough.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Titles",
+      "Text"
+     ]
+    }
+   },
+   {
+    "color": "#C7E4FF",
+    "kicker": "Basic 3",
+    "head": [
+     "Check the",
+     "contrast."
+    ],
+    "body": "Text should be easy to read against its background.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Clear",
+      "Readable"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Basic 4",
+    "head": [
+     "Match your",
+     "Arabic font."
+    ],
+    "body": "Choose an Arabic font that feels like your English one.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Arabic",
+      "English"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Basic 5",
+    "head": [
+     "Stay",
+     "consistent."
+    ],
+    "body": "Use the same style on every page and every post.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Same",
+      "Everywhere"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Need a look",
+    "that's yours?"
+   ],
+   "body": "We design bilingual websites that match your brand."
+  }
+ },
+ "p20": {
+  "layout": "N",
+  "pat": "checks",
+  "caption": "💬 Reach you in one tap: 5 ideas for your website\n\n1️⃣ Add a WhatsApp button\n2️⃣ Put it where people look\n3️⃣ Write a ready message\n4️⃣ Share your hours\n5️⃣ Keep a backup option\n\nThe easier it is to reach you, the more people will.\n\nWant it set up? Message us or visit webelle.ae 💚\n\nاجعل التواصل معك بنقرة واحدة 💬\n\n#WhatsApp #WebDesign #DubaiBusiness #UAE #CustomerService #WeBelle",
+  "cover": {
+   "color": "#D9D2FF",
+   "pill": "Contact",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Tap",
+     "Chat",
+     "Reply"
+    ]
+   },
+   "head": [
+    "Reach you",
+    "in one tap."
+   ],
+   "ar": "اجعل التواصل معك بنقرة واحدة",
+   "sub": "5 ideas for your website."
+  },
+  "slides": [
+   {
+    "color": "#FFC7E4",
+    "kicker": "Idea 1",
+    "head": [
+     "Add a WhatsApp",
+     "button."
+    ],
+    "body": "Many customers like to message before they call.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Chat",
+      "Button"
+     ]
+    }
+   },
+   {
+    "color": "#C7E4FF",
+    "kicker": "Idea 2",
+    "head": [
+     "Put it where",
+     "they look."
+    ],
+    "body": "Place it in a corner of the screen and on your contact page.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Corner",
+      "Contact"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Idea 3",
+    "head": [
+     "Write a ready",
+     "message."
+    ],
+    "body": "Pre-fill a short message so it takes just one tap.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Ready",
+      "One tap"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Idea 4",
+    "head": [
+     "Share your",
+     "hours."
+    ],
+    "body": "Tell people when you usually reply.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Hours",
+      "Reply"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Idea 5",
+    "head": [
+     "Keep a",
+     "backup."
+    ],
+    "body": "Add email and a form for people who skip WhatsApp.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Email",
+      "Form"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Want a button",
+    "that works?"
+   ],
+   "body": "We can connect your website to WhatsApp, email and forms."
+  }
  }
 }

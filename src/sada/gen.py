@@ -66,6 +66,7 @@ THEMES={"A":dict(cv=VI,cf=WH,ct=TD,pb=VI,s=BONE,acc=VI,accf=WH,sub="#E6DFFF"),
 "D":dict(cv=LAV,cf=TD,ct=VI,pb=TD,s=MINT,acc=TD,accf=MINT,sub="#2A1F66"),
 "E":dict(cv=VI,cf=WH,ct=TD,pb=MINT,s=LAV,acc=TD,accf=LAV,sub="#E6DFFF")}
 def render(p,tag):
+    if p.get("layout")=="N": return renderN(p,tag)
     os.makedirs(OUT,exist_ok=True); cv=p["cover"]; T=THEMES[p.get("theme","A")]
     c=C(T["cv"]); c.tx(64,72,"SADA",F("J",54),T["cf"]); c.pill(1016,98,"CLIPPING · UGC",TD if T["cv"]!=TD else VI,WH)
     y=190
@@ -91,6 +92,65 @@ def render(p,tag):
     c.wrap(64,740,"Book a free call and we will map your first campaign. Content in Arabic and English.","JM",38,T["sub"],900,56)
     c.rr(48,930,1032,1160,44,TD); c.ar(996,985,"جاهز لتنتشر في كل مكان؟",54,WH); c.ar(996,1052,"احجز مكالمتك المجانية مع SADA",36,MINT); c.tx(96,1128,"sadaclips.com",F("J",36,True),LAV,"lm")
     bar(c,7,7,T["s"],TD,T["acc"],T["accf"],"Book a call"); c.save(f"{OUT}/{tag}_07.jpg")
+def blend(a, b, t):
+    a = a.lstrip("#"); b = b.lstrip("#")
+    return "#%02X%02X%02X" % tuple(int(int(a[i:i+2], 16)*(1-t)+int(b[i:i+2], 16)*t) for i in (0, 2, 4))
+def pat(c, kind, tone):
+    d = c.d; k = S
+    if kind == "dots":
+        for y in range(36, 1350, 54):
+            for x in range(36, 1080, 54): d.ellipse([(x-5)*k, (y-5)*k, (x+5)*k, (y+5)*k], fill=tone)
+    elif kind == "stripes":
+        for o in range(-1350, 1100, 52): d.line([(o*k, 1350*k), ((o+1350)*k, 0)], fill=tone, width=11*k)
+    elif kind == "grid":
+        for x in range(0, 1100, 60): d.line([(x*k, 0), (x*k, H)], fill=tone, width=2*k)
+        for y in range(0, 1400, 60): d.line([(0, y*k), (W, y*k)], fill=tone, width=2*k)
+    elif kind == "rings":
+        for r in range(90, 1900, 96): d.ellipse([(1080-r)*k, (0-r)*k, (1080+r)*k, (0+r)*k], outline=tone, width=7*k)
+    elif kind == "checks":
+        q = 90
+        for r in range(0, 16):
+            for cc in range(0, 13):
+                if (r+cc) % 2 == 0: d.rectangle([cc*q*k, r*q*k, (cc+1)*q*k, (r+1)*q*k], fill=tone)
+
+def _T(bg,tone,fg,hlb,hlf,body,panel,abox,arf,tile,tfg,pb,pf,cb,ct,cfg,chb,chf,csub,cbox):
+    return dict(bg=bg,tone=tone,fg=fg,hlb=hlb,hlf=hlf,body=body,panel=panel,abox=abox,arf=arf,tile=tile,tfg=tfg,pb=pb,pf=pf,cb=cb,ct=ct,cfg=cfg,chb=chb,chf=chf,csub=csub,cbox=cbox)
+THN={"N1":_T(TD,TM,WH,MINT,TD,"#CFE6E0","#0B2A28",VI,WH,MINT,TD,TD,MINT,VI,"#6D43F5",WH,MINT,TD,"#E6DFFF",TD),
+"N2":_T(VI,"#6D43F5",WH,LAV,TD,"#E6DFFF",TD,TD,MINT,TD,WH,MINT,TD,MINT,"#7EE3C5",TD,TD,MINT,"#0B3A35",TD),
+"N3":_T(MINT,"#7EE3C5",TD,TD,MINT,"#0B3A35",TD,VI,WH,TD,WH,VI,WH,TD,TM,WH,MINT,TD,"#BFE9DF",VI),
+"N4":_T(LAV,"#BDAEFF",TD,VI,WH,"#2A1F66",TD,TD,WH,VI,WH,MINT,TD,VI,"#6D43F5",WH,LAV,TD,"#E6DFFF",TD),
+"N5":_T(BONE,"#D6E2DE",TD,VI,WH,"#33423f",TD,TD,MINT,TD,WH,VI,WH,LAV,"#BDAEFF",TD,VI,WH,"#2A1F66",TD)}
+def renderN(p,tag):
+    os.makedirs(OUT,exist_ok=True); cv=p["cover"]; T=THN[p["theme"]]; pk=p.get("pat","dots")
+    def base(bg,tone): c=C(bg); pat(c,pk,tone); return c
+    def bar2(c,i,label="Swipe"): bar(c,i,7,T["tile"],T["tfg"],T["pb"],T["pf"],label)
+    c=base(T["bg"],T["tone"]); c.tx(64,72,"SADA",F("J",54),T["fg"]); c.pill(1016,98,"CLIPPING · UGC",T["hlb"],T["hlf"])
+    y=190
+    for k,ln in enumerate(cv["head"]):
+        if k==1: c.hl(64,y,"",ln,"",120,T["fg"],T["hlb"],T["hlf"],24)
+        else: c.tx(64,y,ln,F("J",120,True),T["fg"])
+        y+=142
+    c.rr(48,640,1032,930,44,T["panel"]); phones(c,540,785,VI,[MINT,LAV,WH,MINT],WH)
+    c.rr(48,950,1032,1160,44,T["abox"]); c.ar(996,1010,cv["ar"],58,T["arf"]); c.ar(996,1084,cv["arsub"],36,T["arf"]); c.tx(96,1125,"sadaclips.com",F("JB",28),T["arf"],"lm")
+    bar2(c,1); c.save(f"{OUT}/{tag}_01.jpg")
+    for i,s in enumerate(p["slides"],2):
+        c=base(T["bg"],T["tone"]); c.tx(64,98,"SADA",F("J",50),T["fg"],"lm"); c.pill(1016,98,s["k"],T["hlb"],T["hlf"])
+        c.tx(52,140,f"{i-1:02d}",F("J",250,True),T["bg"],"la",stroke_width=5*S,stroke_fill=T["fg"])
+        y=410
+        for ln in s["h"]:
+            if isinstance(ln,str): c.tx(64,y,ln,F("J",96,True),T["fg"])
+            else: c.hl(64,y,ln[0],ln[1],ln[2],96,T["fg"],T["hlb"],T["hlf"])
+            y+=110
+        c.wrap(64,y+24,s["b"],"JM",40,T["body"],900,56)
+        c.rr(48,960,1032,1140,44,T["abox"])
+        for k,t in enumerate(s["ar"]): c.ar(996,1010+k*60,t,42,T["arf"])
+        bar2(c,i); c.save(f"{OUT}/{tag}_{i:02d}.jpg")
+    c=base(T["cb"],T["ct"]); cf=T["cfg"]; c.tx(64,72,"SADA",F("J",54),cf); c.pill(1016,98,"YOUR MOVE",T["chb"],T["chf"])
+    c.tx(64,230,"READY TO",F("J",150,True),cf); c.tx(64,380,"BE",F("J",150,True),cf)
+    c.hl(64,575,"","EVERYWHERE?","",112,cf,T["chb"],T["chf"])
+    c.wrap(64,740,"Book a free call and we will map your first campaign. Content in Arabic and English.","JM",38,T["csub"],900,56)
+    c.rr(48,930,1032,1160,44,T["cbox"]); c.ar(996,985,"جاهز لتنتشر في كل مكان؟",54,WH); c.ar(996,1052,"احجز مكالمتك المجانية مع SADA",36,MINT); c.tx(96,1128,"sadaclips.com",F("J",36,True),LAV,"lm")
+    bar(c,7,7,T["tile"],T["tfg"],T["pb"],T["pf"],"Book a call"); c.save(f"{OUT}/{tag}_07.jpg")
 if __name__=="__main__":
     posts=json.load(open(sys.argv[1]))
     for tag in sys.argv[2:]: render(posts[tag],tag)
