@@ -2187,5 +2187,119 @@
    ],
    "body": "We can connect your website to WhatsApp, email and forms."
   }
+ },
+ "gbp": {
+  "layout": "N",
+  "pat": "grid",
+  "caption": "📍 Google Business Profile is opening up in Syria\n\nEarly reports show businesses in Syria can now start setting up a Google Business Profile. Google hasn't officially announced it yet, so availability may vary.\n\n1️⃣ Your free business listing\n2️⃣ Why it matters\n3️⃣ Get your details ready\n4️⃣ Add photos and reviews\n5️⃣ Use Arabic and English\n\nNeed help preparing? Message us or visit webelle.ae 💚\n\nملف نشاطك التجاري على Google في سوريا 📍\n\n#GoogleBusinessProfile #Syria #LocalSEO #GoogleMaps #SmallBusiness #WeBelle",
+  "cover": {
+   "color": "#C7E4FF",
+   "pill": "News",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     "Maps",
+     "Search",
+     "Reviews"
+    ]
+   },
+   "head": [
+    "Google Business",
+    "Profile in Syria."
+   ],
+   "ar": "ملفك التجاري على Google",
+   "sub": "Early reports say it's opening up.",
+   "hs": 100,
+   "ars": 52
+  },
+  "slides": [
+   {
+    "color": "#C7E4FF",
+    "kicker": "Step 1",
+    "head": [
+     "Your free",
+     "listing."
+    ],
+    "body": "It shows your business on Google Search and Maps, with hours, phone and directions.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Search",
+      "Maps"
+     ]
+    }
+   },
+   {
+    "color": "#FFD3C2",
+    "kicker": "Step 2",
+    "head": [
+     "Why it",
+     "matters."
+    ],
+    "body": "When people search nearby, a complete profile helps them find and trust you.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Found",
+      "Trusted"
+     ]
+    }
+   },
+   {
+    "color": "#D9D2FF",
+    "kicker": "Step 3",
+    "head": [
+     "Get your",
+     "details ready."
+    ],
+    "body": "Exact business name, address, phone number, opening hours and category.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Name",
+      "Address"
+     ]
+    }
+   },
+   {
+    "color": "#FFE9A8",
+    "kicker": "Step 4",
+    "head": [
+     "Add photos",
+     "and reviews."
+    ],
+    "body": "Real photos and customer reviews build trust before anyone visits.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Photos",
+      "Reviews"
+     ]
+    }
+   },
+   {
+    "color": "#FFC7E4",
+    "kicker": "Step 5",
+    "head": [
+     "Both Arabic",
+     "and English."
+    ],
+    "body": "Use clear, consistent details in both languages so more people can find you.",
+    "graphic": {
+     "kind": "chips",
+     "items": [
+      "Arabic",
+      "English"
+     ]
+    }
+   }
+  ],
+  "cta": {
+   "head": [
+    "Want help",
+    "setting it up?"
+   ],
+   "body": "We can prepare your website and business details in English and Arabic."
+  }
  }
 }

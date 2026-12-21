@@ -105,13 +105,13 @@ def renderN(post, tag):
     def base(bg):
         c = C(); c.d.rectangle([0, 0, W, H], fill=bg); pat(c, pk, blend(bg, INK, 0.09)); return c
     c = base(cv["color"]); c.tx(64, 92, "WeBelle", F("J", 54), INK); c.pill(1016, 118, cv["pill"], INK, WHITE)
-    c.rr(48, 190, 1032, 770, 56, WHITE); c.head(96, 245, cv["head"], 112, INK, 124)
+    c.rr(48, 190, 1032, 770, 56, WHITE); c.head(96, 245, cv["head"], cv.get("hs", 112), INK, 124)
     c.tx(96, 245+len(cv["head"])*124+8, cv["sub"], F("JM", 38), "#3a3a44")
     fn = F("JB", 38); x = 96
     for i, t in enumerate(cv["graphic"]["items"]):
         w = fn.getlength(t)/S+68; c.rr(x, 630, x+w, 700, 35, COLS[i % 7]); c.tx(x+w/2, 666, t, fn, INK, "mm"); x += w+16
     c.circ(920, 770, 70, INK); c.tx(920, 774, "\u2192", F("J", 64, True), LIME, "mm")
-    c.rr(48, 830, 1032, 1140, 56, INK); c.tx(984, 960, cv["ar"], F("R", 60), WHITE, "rm", direction="rtl", language="ar")
+    c.rr(48, 830, 1032, 1140, 56, INK); c.tx(984, 960, cv["ar"], F("R", cv.get("ars", 60)), WHITE, "rm", direction="rtl", language="ar")
     c.tx(96, 1085, "webelle.ae", F("JB", 32), LIME, "lm")
     c.bottom(1, n, "Swipe", LIME, INK, INK, LIME); c.save(f"{OUT}/{tag}_01.jpg")
     for i, sl in enumerate(post["slides"], 2):
