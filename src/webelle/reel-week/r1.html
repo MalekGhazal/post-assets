@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="lib.css"></head><body><script src="node_modules/gsap/dist/gsap.min.js"></script><script src="node_modules/gsap/dist/CustomEase.min.js"></script><script src="lib.js"></script><script>
+document.body.style.background='var(--lilac)';
+const MAG='<svg viewBox="0 0 100 100"><circle cx="42" cy="42" r="28" fill="none" stroke="#fff" stroke-width="12"/><path d="M63 63L86 86" stroke="#fff" stroke-width="13" stroke-linecap="round"/></svg>';
+add('<div class="f" style="background:var(--lilac)"></div>');
+head('a',240,176,['They&rsquo;re','searching.']);
+// results column
+const RH=250,GAP=26,ST=RH+GAP,N=16,ME=13;const S={y:0,me:ME,s:1};
+add('<div class="f" id="view" style="clip-path:inset(0 0 0 0)"><div id="col" class="a" style="left:66px;top:0;width:948px"></div></div>');
+const cs=['#fff'];let h='';
+for(let i=0;i<N;i++)h+=`<div class="a r" id="r${i}" style="left:0;top:0;width:948px;height:${RH}px;border-radius:52px;background:#fff"><i class="a" style="left:44px;top:50px;width:150px;height:150px;border-radius:40px;background:${['var(--peach)','var(--mint)','var(--sky)','#e6e7ef'][i%4]}"></i><i class="a" style="left:236px;top:62px;width:${[520,430,580,470][i%4]}px;height:38px;border-radius:19px;background:#c9cbd8"></i><i class="a" style="left:236px;top:124px;width:${[600,640,560,620][i%4]}px;height:24px;border-radius:12px;background:#e3e4ec"></i><i class="a" style="left:236px;top:168px;width:${[380,300,440,340][i%4]}px;height:24px;border-radius:12px;background:#e3e4ec"></i></div>`;
+h+=`<div class="a" id="mw" style="left:0;top:0"><div class="a" id="me" style="left:0;top:0;width:948px;height:${RH}px;border-radius:52px;background:var(--blue);color:#fff"><i class="a" style="left:44px;top:50px;width:150px;height:150px;border-radius:40px;background:#fff"><svg viewBox="0 0 100 100" style="position:absolute;inset:22px"><path d="M50 6A32 32 0 0 1 82 38C82 62 50 94 50 94S18 62 18 38A32 32 0 0 1 50 6Z" fill="#2f7bff"/><circle cx="50" cy="38" r="12" fill="#fff"/></svg></i><b class="a" style="left:236px;top:54px;font-size:72px;letter-spacing:-.045em;line-height:1;white-space:nowrap">Your business</b><span class="a" style="left:240px;top:148px;font-family:LX;font-weight:400;font-size:42px;white-space:nowrap">Open now &middot; Near you</span></div></div>`;
+h+=`<div class="pl" id="pg" style="left:0;top:0;width:948px;height:110px;line-height:106px;background:var(--ink);color:#fff;font-size:60px">Page 2</div>`;
+$('#col').innerHTML=h;
+head('p1',240,176,['Page 1.']);head('b',240,160,['You&rsquo;re','down here.']);head('c1',240,176,['Clear','titles.']);head('c2',240,176,['Fast','pages.']);head('c3',240,176,['Local','details.']);
+const B1=bg('var(--mint)');
+add('<div class="f" id="top2"></div>');head('d',240,176,['Easier','to find.']);
+const B2=bg('var(--ink)');
+// search bar
+const Q='coffee near me',T={n:0,y:860,x:0,o:1};
+add(`<div id="bar" class="a" style="left:66px;top:0;width:948px;height:200px;border-radius:100px;background:#fff;box-shadow:0 30px 60px rgba(20,21,27,.12)"><span id="q" class="a" style="left:66px;top:0;line-height:192px;font-size:84px;letter-spacing:-.045em;white-space:nowrap"></span><i id="car" class="a" style="top:52px;width:8px;height:96px;border-radius:4px;background:var(--blue)"></i><div id="mg" class="a" style="right:24px;top:24px;width:152px;height:152px;border-radius:76px;background:var(--blue)"><div style="position:absolute;inset:36px">${MAG}</div></div></div>`);
+up('a',.02,{duration:.5});tl.to(T,{n:Q.length,duration:1.2,ease:'none'},.6);nudge('#mg',2.0,.84);
+off('a',2.2);tl.to(T,{y:-320,duration:.5,ease:'power3.in'},2.3);
+// column enters then scrolls to page 2
+tl.fromTo(S,{y:-1900},{y:-620,duration:.7},2.5).to(S,{y:(ME)*ST-1000+110,duration:1.35,ease:'io'},3.2);
+up('p1',2.75);off('p1',3.55);up('b',4.2);nudge('#me',4.5,1.05);
+const jump=(t,to,h0,h1)=>{off(h0,t-.3);up(h1,t);tl.to(S,{me:to,y:to*ST-1000+(to>7?110:0),duration:.6,ease:'io'},t-.05);};
+jump(6,9,'b','c1');jump(7.5,5,'c1','c2');jump(9,0,'c2','c3');
+off('c3',10.2);tl.to(S,{y:-760,duration:.6,ease:'io'},10.3);
+wipe(B1,10.3,540,1000);
+up('d',10.75);nudge('#me',11,1.05);
+off('d',12.2);wipe(B2,12.2,540,900);
+cta(12.55,['Can they','find you?'],190,'Let&rsquo;s fix that together.',{icon:MAG,end:15.2,keep:1});
+// pill turns back into the search bar
+draws.push(t=>{
+ $('#col').style.transform=`translateY(${-S.y}px)`;
+ const above=i=>i<S.me?i:i+1; // our card takes a slot
+ for(let i=0;i<N;i++){const k=Math.min(1,Math.max(0,i-S.me+1)),e=k*k*(3-2*k),slot=i+e,y=slot*ST+(slot>7.5?136:0);$('#r'+i).style.transform=`translateY(${y}px)`}
+ const m=S.me,py=8*ST-0;$('#pg').style.transform=`translateY(${py}px)`;
+ $('#mw').style.transform=`translateY(${m*ST+Math.min(1,Math.max(0,m-7))*136}px)`;
+ const on=t>2.4&&t<13;$('#view').style.visibility=on?'visible':'hidden';
+ $('#view').style.clipPath=`inset(${t<10.3?650:560}px 0 0 0)`;
+ if(t>=10.3){$$('.r').forEach((e,i)=>e.style.opacity=1)}else $$('.r').forEach(e=>e.style.opacity=1);
+ const n=Math.round(T.n);$('#q').textContent=Q.slice(0,n);$('#car').style.left=(74+$('#q').offsetWidth)+'px';$('#car').style.opacity=(t%1<.55||(t>.6&&t<1.8))?1:0;
+ $('#bar').style.transform=`translateY(${T.y}px)`;$('#bar').style.visibility=T.y>-300?'visible':'hidden';
+});
+// end: pill lifts out, lilac returns
+const E={r:0};add('<div class="f" id="bgE" style="background:var(--lilac)"></div>');root.insertBefore($('#bgE'),$('#logo'));
+tl.to(E,{r:2300,duration:.7,ease:'io'},15.2).to(PC,{c:1,duration:.4,ease:'power3.in'},15.2).to('#pic',{scale:0,duration:.25,ease:'power3.in'},15.45);
+tl.set(T,{n:0,y:1960},15.2).to(T,{y:860,duration:.55},15.44);
+root.appendChild($('#bar'));
+draws.push(()=>{const e=$('#bgE');e.style.visibility=E.r>1?'visible':'hidden';e.style.clipPath=`circle(${E.r}px at 884px 1180px)`});
+// view must sit above mint
+root.insertBefore($('#view'),$('#d'));['p1','b','c1','c2','c3'].forEach(i=>root.insertBefore($('#'+i),$('#d')));
+go(16,[[0,.5],[2.2,4.6],[5.65,6.7],[7.15,8.2],[8.65,9.8],[10.15,11.4],[12.15,13.4],[14.1,14.5],[15.2,16]]);
+</script></body></html>

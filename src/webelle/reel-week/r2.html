@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="lib.css"></head><body><script src="node_modules/gsap/dist/gsap.min.js"></script><script src="node_modules/gsap/dist/CustomEase.min.js"></script><script src="lib.js"></script><script>
+const C={k:'#14151b',r:'#ff5a3c',p:'#ffd2c2',l:'#d9d2ff',b:'#2f7bff',m:'#c6f2dc',w:'#ffffff',y:'#ffc83d'};
+const mark=(s,a=C.r,b=C.y)=>`<svg width="${s}" height="${s}" viewBox="0 0 100 100" style="display:block"><path d="M0 50A50 50 0 0 1 50 0V50Z" fill="${a}"/><path d="M50 50H100A50 50 0 0 1 50 100Z" fill="${a}"/><circle cx="75" cy="25" r="25" fill="${b}"/><rect x="0" y="50" width="50" height="50" fill="${b}"/></svg>`;
+add('<div class="f" style="background:var(--ink)"></div>');
+head('a',240,176,['Hide','your logo.'],'w');head('a2',1300,176,['Still you?'],'w');
+add(`<div id="lg" class="a" style="left:66px;top:740px;width:948px;height:400px;border-radius:64px;background:#fff"><div class="a" id="mk" style="left:60px;top:90px">${mark(220)}</div><b class="a" style="left:320px;top:140px;font-size:112px;letter-spacing:-.05em;line-height:1">yourbrand</b></div>`);
+add('<div id="hide" class="a" style="left:96px;top:800px;width:888px;height:280px;border-radius:44px;background:var(--red)"></div>');
+const B1=bg(C.p),B1b=bg(C.b),B2=bg(C.l),B3=bg(C.m),B4=bg('var(--paper)');
+// tile wall
+const W=4,Hh=5,TS=237;let g='';
+for(let r=0;r<Hh;r++)for(let c=0;c<W;c++){const i=r*W+c,k=(r*2+c*3)%5;const sh=[`<path d="M0 100A100 100 0 0 1 100 0V100Z"/>`,`<circle cx="50" cy="50" r="50"/>`,`<path d="M0 0H100A100 100 0 0 1 0 100Z"/>`,`<rect width="100" height="50"/><path d="M0 50A50 50 0 0 0 100 50Z"/>`,`<path d="M0 0A100 100 0 0 0 100 100V0Z"/>`][k];
+ g+=`<div class="a tl" id="t${i}" style="left:${66+c*TS}px;top:${600+r*TS}px;width:${TS+1}px;height:${TS+1}px;overflow:hidden"><i class="a bk" style="inset:0"></i><svg class="a sh" width="${TS+1}" height="${TS+1}" viewBox="0 0 100 100">${sh}</svg></div>`}
+add('<div id="wall" class="f">'+g+'</div>');
+head('s1',240,210,['Shape.']);head('s2',240,210,['Colour.'],'w');head('s3',240,210,['Type.']);head('s4',240,210,['Voice.']);
+add(`<div class="a" id="aa" style="left:66px;top:620px;width:460px;height:760px;border-radius:64px;background:var(--ink);color:#fff;overflow:hidden"><span class="a" style="left:44px;top:180px;font-size:290px;letter-spacing:-.06em;line-height:1">Aa</span><b class="a" style="left:50px;bottom:50px;font-size:54px;letter-spacing:-.03em">English</b></div>
+<div class="a" id="ab" style="left:554px;top:620px;width:460px;height:760px;border-radius:64px;background:${C.r};color:#fff;overflow:hidden"><span class="a ar" style="right:56px;top:20px;font-size:330px;line-height:1.5">أب</span><b class="a ar" style="right:50px;bottom:34px;font-size:58px">عربي</b></div>`);
+add(`<div class="a" id="v1" style="left:66px;top:640px;width:800px;height:270px;border-radius:80px 80px 80px 18px;background:#fff;white-space:nowrap;font-size:96px;line-height:262px;padding-left:60px;letter-spacing:-.045em">Hey, neighbour.</div>
+<div class="a" id="v2" style="right:66px;top:960px;width:760px;height:270px;border-radius:80px 80px 18px 80px;background:${C.r};color:#fff;font-size:96px;line-height:262px;padding-left:60px;letter-spacing:-.045em">The usual?</div>`);
+// applied items
+const pat=(n,s)=>{let o='';for(let i=0;i<n*n;i++)o+=`<g transform="translate(${(i%n)*100},${Math.floor(i/n)*100})">${['<path d="M0 50A50 50 0 0 1 50 0V50Z" fill="#ff5a3c"/><rect x="50" y="50" width="50" height="50" fill="#ffc83d"/>','<circle cx="50" cy="50" r="50" fill="#ffc83d"/>','<path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#ff5a3c"/>','<path d="M0 50A50 50 0 0 0 100 50Z" fill="#2f7bff"/>'][(i+Math.floor(i/n))%4]}</g>`;return o};
+add(`<svg class="a it" id="i0" style="left:66px;top:640px" width="460" height="470" viewBox="0 0 460 470"><rect width="460" height="470" rx="56" fill="${C.p}"/><defs><clipPath id="cu"><path d="M130 130H330L306 400a20 20 0 0 1-20 18H174a20 20 0 0 1-20-18Z"/></clipPath></defs><g clip-path="url(#cu)"><rect width="460" height="470" fill="#fff"/><g transform="translate(120,190) scale(.75)">${pat(3)}</g></g><rect x="112" y="92" width="236" height="46" rx="18" fill="#14151b"/></svg>
+<svg class="a it" id="i1" style="left:554px;top:640px" width="460" height="470" viewBox="0 0 460 470"><rect width="460" height="470" rx="56" fill="${C.b}"/><path d="M175 170V130a55 55 0 0 1 110 0V170" fill="none" stroke="#fff" stroke-width="16"/><defs><clipPath id="bg_"><rect x="105" y="160" width="250" height="250" rx="16"/></clipPath></defs><g clip-path="url(#bg_)"><rect width="460" height="470" fill="#fff"/><g transform="translate(105,160) scale(.835)">${pat(3)}</g></g></svg>
+<svg class="a it" id="i2" style="left:66px;top:1138px" width="460" height="420" viewBox="0 0 460 420"><rect width="460" height="420" rx="56" fill="${C.l}"/><g transform="rotate(-9 230 210)"><rect x="75" y="115" width="310" height="190" rx="18" fill="#14151b"/><g transform="translate(75,115) scale(.95)">${pat(2)}</g><rect x="285" y="250" width="80" height="12" rx="6" fill="#fff"/><rect x="285" y="274" width="54" height="12" rx="6" fill="#8c8da3"/></g></svg>
+<svg class="a it" id="i3" style="left:554px;top:1138px" width="460" height="420" viewBox="0 0 460 420"><rect width="460" height="420" rx="56" fill="${C.m}"/><defs><clipPath id="ph"><rect x="142" y="62" width="176" height="330" rx="30"/></clipPath></defs><rect x="130" y="50" width="200" height="354" rx="42" fill="#14151b"/><g clip-path="url(#ph)"><rect x="142" y="62" width="176" height="330" fill="#fff"/><g transform="translate(142,62) scale(.59)">${pat(3)}</g><rect x="162" y="268" width="136" height="16" rx="8" fill="#14151b"/><rect x="162" y="298" width="96" height="12" rx="6" fill="#c9cbd8"/><rect x="162" y="334" width="136" height="38" rx="19" fill="#ff5a3c"/></g></svg>`);
+head('n',240,176,['No name','needed.']);
+const B5=bg('var(--ink)');
+// A
+up('a',.02,{duration:.5});tl.fromTo('#hide',{clipPath:'inset(0 100% 0 0 round 44px)'},{clipPath:'inset(0 0% 0 0 round 44px)',duration:.5,ease:'io'},.9);
+up('a2',1.5);off('a',2.65);off('a2',2.65);
+tl.to('#lg',{x:-1200,duration:.45,ease:'power3.in'},2.6).to('#hide',{x:1200,duration:.45,ease:'power3.in'},2.6);
+// B shape
+wipe(B1,2.75);up('s1',3.05);
+const COL=[[C.p,C.k],[C.b,C.w],[C.r,C.y],[C.l,C.b],[C.y,C.k],[C.m,C.r]];
+for(let i=0;i<20;i++){const r=Math.floor(i/4),c=i%4,d=(r+c)*.045,k=(i*5+r)%6;
+ tl.set(`#t${i} .sh`,{fill:C.k},0);tl.set(`#t${i} .bk`,{backgroundColor:C.p},0);
+ tl.fromTo(`#t${i}`,{scale:0,rotation:-90},{scale:1,rotation:0,duration:.55},3+d);
+ tl.to(`#t${i} .sh`,{rotation:[90,180,-90,180][(i+r)%4],transformOrigin:'50% 50%',duration:.55,ease:'io'},3.75+d);
+ tl.to(`#t${i} .bk`,{backgroundColor:COL[k][0],duration:.18,ease:'none'},4.5+d).to(`#t${i} .sh`,{fill:COL[k][1],duration:.18,ease:'none'},4.5+d);
+ tl.to(`#t${i} .sh`,{rotation:'+='+[90,-90,180,90][(i+c)%4],transformOrigin:'50% 50%',duration:.55,ease:'io'},5.05+d);
+ tl.to(`#t${i}`,{scale:0,duration:.28,ease:'power3.in'},5.9+d*.4)}
+off('s1',4.25);wipe(B1b,4.35,540,300,.6);up('s2',4.55);off('s2',5.8);
+// type
+wipe(B2,5.95);up('s3',6.1);
+tl.fromTo('#aa',{x:-900,rotation:-14},{x:0,rotation:0},6.1).fromTo('#ab',{x:900,rotation:14},{x:0,rotation:0},6.25);
+off('s3',7.3);tl.to('#aa',{y:-1700,duration:.4,ease:'power3.in'},7.25).to('#ab',{y:1500,duration:.4,ease:'power3.in'},7.25);
+wipe(B3,7.35);up('s4',7.55);
+tl.fromTo('#v1',{scale:0,transformOrigin:'0 100%'},{scale:1,duration:.5},7.55).fromTo('#v2',{scale:0,transformOrigin:'100% 100%'},{scale:1,duration:.5},8.05);
+off('s4',8.95);tl.to('#v1',{x:-1100,duration:.35,ease:'power3.in'},8.95).to('#v2',{x:1100,duration:.35,ease:'power3.in'},8.95);
+// applied
+wipe(B4,9);[0,1,2,3].forEach(i=>tl.fromTo('#i'+i,{scale:.4,autoAlpha:0,rotation:[-12,12,10,-10][i]},{scale:1,autoAlpha:1,rotation:0,duration:.55},9.5+i*.25));
+up('n',10.5);
+off('n',12.15);[0,1,2,3].forEach(i=>tl.to('#i'+i,{scale:0,duration:.3,ease:'power3.in'},12.15+i*.03));
+wipe(B5,12.2);cta(12.5,['Would they','know you?'],176,'Let&rsquo;s build your brand.',{end:15.2});
+
+add(`<div id="lgZ" class="a" style="left:66px;top:740px;width:948px;height:400px;border-radius:64px;background:#fff"><div class="a" style="left:60px;top:90px">${mark(220)}</div><b class="a" style="left:320px;top:140px;font-size:112px;letter-spacing:-.05em;line-height:1">yourbrand</b></div>`);
+tl.fromTo('#lgZ',{x:1200},{x:0,duration:.5},15.5);
+go(16,[[0,.5],[.85,1.4],[2.6,3.9],[4.2,4.6],[4.95,5.9],[5.85,6.9],[7.2,8.4],[8.9,10.7],[12.1,13.4],[14,14.4],[15.2,16]]);
+</script></body></html>

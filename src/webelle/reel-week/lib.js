@@ -1,0 +1,30 @@
+gsap.registerPlugin(CustomEase);CustomEase.create('out','0.16,1,0.3,1');CustomEase.create('io','0.76,0,0.18,1');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],L=s=>s+' .ln>span',root=document.body.appendChild(Object.assign(document.createElement('div'),{className:'f'}));
+const add=h=>root.insertAdjacentHTML('beforeend',h);
+const tl=gsap.timeline({paused:true,defaults:{duration:.6,ease:'out'}});
+const head=(id,top,size,lines,cls='',st='')=>add(`<div class="h ${cls}" id="${id}" style="top:${top}px;font-size:${size}px;${st}">${lines.map(l=>`<span class="ln"><span>${l}</span></span>`).join('')}</div>`);
+const up=(s,t,o={})=>tl.fromTo(L('#'+s),{yPercent:125},{yPercent:0,stagger:.09,...o},t);
+const off=(s,t,o={})=>tl.to(L('#'+s),{yPercent:-130,duration:.3,ease:'power3.in',stagger:.04,...o},t);
+const pop=(s,t,o={})=>tl.fromTo(s,{scale:0},{scale:1,duration:.45,...o},t);
+const nudge=(s,t,k=1.06)=>tl.to(s,{scale:k,duration:.1,ease:'power2.out'},t).to(s,{scale:1,duration:.4},t+.1);
+const draws=[];const BG=[];
+const bg=(c)=>{const o={r:0,x:540,y:960,i:BG.length};BG.push(o);add(`<div class="f" id="bg${o.i}" style="background:${c}"></div>`);return o};
+const wipe=(o,t,x=540,y=960,d=.75)=>{o.x=x;o.y=y;tl.fromTo(o,{r:0},{r:2250,duration:d,ease:'io'},t)};
+const ARROW='<svg viewBox="0 0 100 100"><path d="M22 50H76M52 24L78 50L52 76" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const TICK='<svg viewBox="0 0 100 100"><path d="M22 52L42 72L78 30" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const PC={c:1};
+function cta(t,lines,size,sub,o={}){const dark=o.dark!==false;
+ add(`<div id="logo" class="a" style="left:66px;top:236px;font-family:FG;font-size:76px;line-height:1;color:${dark?'#fff':'var(--ink)'}"><span style="font-weight:850">WE</span><span style="font-weight:300">Belle</span></div>`);
+ head('ch',390,size,lines,dark?'w':'');head('cs',o.subTop||880,58,[sub],'',`font-family:LX;font-weight:400;letter-spacing:-.02em;color:${dark?'#c9cad6':'#4a4c5b'}`);
+ add(`<div id="pill"><div class="h">webelle.ae</div><div id="pic">${o.icon||ARROW}</div></div>`);
+ tl.fromTo('#logo',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.5},t);up('ch',t+.05);up('cs',t+.5);
+ tl.fromTo(PC,{c:1},{c:0,duration:.65,ease:'io'},t+.45);pop('#pic',t+.4,{duration:.4});
+ nudge('#pic',t+1.6,.86);
+ const e=o.end;off('ch',e);off('cs',e);tl.to('#logo',{autoAlpha:0,duration:.25},e);
+ if(!o.keep)tl.to(PC,{c:1,duration:.35,ease:'power3.in'},e).to('#pic',{scale:0,duration:.25,ease:'power3.in'},e+.08);
+ draws.push(()=>{const p=$('#pill');p.style.clipPath=PC.c>.0005?`inset(${32*PC.c}px ${32*PC.c}px ${32*PC.c}px ${720*PC.c}px round ${130-32*PC.c}px)`:'none';p.style.background=PC.c>.995?'transparent':'#fff';p.querySelector('.h').style.visibility=PC.c>.97?'hidden':'visible'});
+}
+function go(dur,fast){tl.set({},{},dur);window.DUR=dur;window.FAST=fast;
+ window.seek=t=>{tl.time(Math.min(t,dur-.0001));BG.forEach((o,i)=>{const e=$('#bg'+i);e.style.visibility=o.r>1?'visible':'hidden';e.style.clipPath=o.r>2200?'none':`circle(${o.r}px at ${o.x}px ${o.y}px)`});draws.forEach(d=>d(t))};
+ window.ready=document.fonts.ready.then(()=>Promise.all([...document.fonts].map(f=>f.load()))).then(()=>seek(0));
+ if(new URLSearchParams(location.search).has('play'))ready.then(()=>{const z=performance.now();(function f(){seek(((performance.now()-z)/1000)%DUR);requestAnimationFrame(f)})()})}
